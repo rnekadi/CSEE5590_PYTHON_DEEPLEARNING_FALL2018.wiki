@@ -1,1 +1,18 @@
-Welcome to the CSEE5590_PYTHON_DEEPLEARNING_FALL2018 wiki!
+Team: 14
+Professor: Yugyung Lee
+
+
+Name: Raju Nekadi
+Class ID: 20
+Email: rn8mh@mail.umkc.edu
+ 
+
+Technical Partner:
+Name: Sneha Mishra
+Class ID: 19
+Email: smccr@mail.umkc.edu
+GitHub 
+
+
+# Objective 
+

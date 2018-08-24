@@ -19,3 +19,6 @@ Email: smccr@mail.umkc.edu
 
 # Objective 
 
+1. State differences between Python 2 and Python 3 version.  
+1. Write a python program for the following:–Take the user first name and last name and print it in reversed form–Take two numbers from user and perform arithmetic operations on them.  
+1. Write a program that accepts a sentence and prints the number of letters and digits in Sentence

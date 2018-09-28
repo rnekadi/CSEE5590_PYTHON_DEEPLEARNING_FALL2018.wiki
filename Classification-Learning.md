@@ -60,8 +60,7 @@ For large values of C, the optimization will choose a smaller-margin hyperplane 
 
 The images below (same as image 1 and image 2 in section 2) are example of two different regularization parameter. Left one has some misclassification due to lower regularization value. Higher value leads to results like right one.
 
-https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/IMG/Regularlization.png
-
+![]( https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/IMG/Regularlization.png)
 
 ### Gamma
 

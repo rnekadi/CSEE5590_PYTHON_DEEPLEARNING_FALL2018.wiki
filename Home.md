@@ -87,11 +87,15 @@ I.At the last we have plotted the loss graph
         
 
 
-Evaluation:
+### Evaluation:  
+
 In order to evaluate the  we run our programme ate get the train loss statistics.
-As we can see below for RMSprop optimizer, epoch=800 and batch size=128 and learning rate of 0.004 we got the minium train loss.
+As we can see below for RMSprop optimizer, epoch=800 and batch size=128 and learning rate of 0.004 we got the minimum train loss. 
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_10.png)
+
 
 Similarly changed the optimizer ,batch size activation function and learning rate and evaluated the train loss as shown below.
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_11.png)
 
 Evaluation Sheet Path:
 https://docs.google.com/spreadsheets/d/1vfn5EH3dsXHxFmImskFtaC3yfTK6_Q_qc6txYm_RevE/edit#gid=0

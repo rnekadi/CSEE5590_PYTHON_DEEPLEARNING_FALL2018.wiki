@@ -97,19 +97,23 @@ As we can see below for RMSprop optimizer, epoch=800 and batch size=128 and lear
 Similarly changed the optimizer ,batch size activation function and learning rate and evaluated the train loss as shown below.
 ![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_12.png)
 
-Evaluation Sheet Path:
+### Evaluation Sheet Path:
 https://docs.google.com/spreadsheets/d/1vfn5EH3dsXHxFmImskFtaC3yfTK6_Q_qc6txYm_RevE/edit#gid=0
 
-Loss Graph: 
+### Loss Graph:  
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/Liner_Loss_RMSprop_4.png)
 
 
 
-Tensorboard Graph:
+### Tensorboard Graph:  
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/Tensorboard%20.png)
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/Linear_Regression.png)
 
 
 
  
-Conclusion: 
+### Conclusion: 
 Using the evaluation above we can see that the RMSprop gives the better training loss as compared to Adam optimizer and also Epoch and learning rate playes very significant role in same. 
 
 

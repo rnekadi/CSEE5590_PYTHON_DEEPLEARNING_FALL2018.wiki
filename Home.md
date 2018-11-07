@@ -8,7 +8,7 @@
 
 ### Raju’s GitHub Link:   
 
-
+https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3 . 
 
 ### Video Link:  
 
@@ -42,8 +42,86 @@ https://archive.ics.uci.edu/ml/datasets/abalone
 
 
 ### Workflow:
-Loaded the dataset and creating the Panda dataframe.  
-![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_1.png)
+A. Loaded the dataset and creating the Panda dataframe.  
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_1.png) . 
+
+
+B.Created the Age Column in abalone_data panda dataframe.  
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_2.png)
+
+
+C. Feature Statistic on given dataset   
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_3.png)
+
+ 
+
+
+As we can see all the Features are Numeric except Sex.
+No Missing Data present.
+
+D. Creating X,Y train and validation dataframe.  
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_4.png)
+
+
+E. Normalizing the train and validation dataframe.  
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_5.png)
+
+
+
+F. Model Definition
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_6.png)
+
+G. Defining the Number Epoch , batch size and defining  tensorboard logic for graph.  
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_7.png)
+
+
+
+H. Fit the Model and calculating the Train and validation score .  
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_8.png)
+
+
+
+I.At the last we have plotted the loss graph  
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_9.png)
+
+        
+
+
+Evaluation:
+In order to evaluate the  we run our programme ate get the train loss statistics.
+As we can see below for RMSprop optimizer, epoch=800 and batch size=128 and learning rate of 0.004 we got the minium train loss.
+
+Similarly changed the optimizer ,batch size activation function and learning rate and evaluated the train loss as shown below.
+
+Evaluation Sheet Path:
+https://docs.google.com/spreadsheets/d/1vfn5EH3dsXHxFmImskFtaC3yfTK6_Q_qc6txYm_RevE/edit#gid=0
+
+Loss Graph: 
+
+
+
+Tensorboard Graph:
+
+
+
+ 
+Conclusion: 
+Using the evaluation above we can see that the RMSprop gives the better training loss as compared to Adam optimizer and also Epoch and learning rate playes very significant role in same. 
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
 
 
 

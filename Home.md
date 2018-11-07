@@ -10,7 +10,8 @@
 
 https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3 . 
 
-### Video Link:  
+### Video Link:   
+https://youtu.be/7OX3JXoEXfs
 
 ### Introduction:    
 

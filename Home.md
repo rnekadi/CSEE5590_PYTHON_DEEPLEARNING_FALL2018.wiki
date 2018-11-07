@@ -82,7 +82,9 @@ H. Fit the Model and calculating the Train and validation score .
 
 
 I.At the last we have plotted the loss graph  
-![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_9.png)
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_9.png) . 
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab3/Documents/LNR_10.png)
+
 
         
 

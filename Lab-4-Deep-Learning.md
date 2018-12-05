@@ -12,7 +12,9 @@ Student ID: 19
 
 Student Name: Sneha Mishra
 
-### Github Link:
+### Github Link:  
+
+https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/tree/master/Lab4
 
 ### Video Link:  
 

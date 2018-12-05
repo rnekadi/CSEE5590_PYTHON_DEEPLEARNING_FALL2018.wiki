@@ -108,3 +108,20 @@ We fitted the model on train data and train it . Calculated the accuracy and sco
 
 This Concludes our workflow.
 
+
+### Dataset:  
+
+http://www.cs.cornell.edu/people/pabo/movie-review-data/
+
+### Parameters:  
+None
+
+### Evaluation: 
+
+After  running the model for the for 20 Epochs, batch size of 80 and dropout of 50%  we got the got the score and accuracy of 69% and 50% respectively.
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/LSTM_MODEL.png)
+
+### Conclusion:
+
+LSTM Model gives average performance  for Text Classification as compared to CNN.   

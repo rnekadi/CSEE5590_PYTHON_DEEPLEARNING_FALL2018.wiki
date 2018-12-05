@@ -140,3 +140,15 @@ From the above models we got below Accuracy and Loss plots.
 
 
 ![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/loss_cnn.png)
+
+### LSTM LOSS AND ACCURACY   
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/accuracy_lstm.png)
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/loss_lstm.png)
+
+### Observations:  
+
+* CNN has achieved good validation accuracy with high consistency , LSTM gave average performance but not consistent as CNN.
+* LSTM model architecture is not for deployment in production .
+* CNN outperformed LSTM in training time.

@@ -72,6 +72,20 @@ After  running the model for the for 20 Epochs, batch size of 80 and dropout of 
 
 ### Conclusion:
 
-CNN Model is very good for Text Classification.
+CNN Model is very good for Text Classification.   
 
+### Objective:
+Implementing the Text Classification using the LSTM Model on text dataset.
+
+### Approaches:
+For Text Classification using CNN we have used the Positive and Negative Polarity datasets.First of all we have loaded preprocessed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.
+
+Split the processed data into train and test for our model.
+
+The setup the LSTM Model using Embedding. Add the LSTM layer of 100 with dropout 20% .Added the Dense of size 2 and activation used is sigmoid . Compile model using adam optimizer Perform Model fitting on train data and evaluated the model score and accuracy.
+
+Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.
+
+
+### Workflow:  
 

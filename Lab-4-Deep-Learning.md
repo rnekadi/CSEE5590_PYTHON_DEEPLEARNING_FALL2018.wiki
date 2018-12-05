@@ -125,3 +125,18 @@ After  running the model for the for 20 Epochs, batch size of 80 and dropout of 
 ### Conclusion:
 
 LSTM Model gives average performance  for Text Classification as compared to CNN.   
+
+
+### Objective:  
+Comparing the LSTM and CNN Model Using above models.
+
+### Comparison Results:  
+
+From the above models we got below Accuracy and Loss plots.
+
+### CNN LOSS and ACCURACY 
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/accuracy_cnn.png)
+
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/loss_cnn.png)

@@ -85,7 +85,14 @@ Split the processed data into train and test for our model.
 The setup the LSTM Model using Embedding. Add the LSTM layer of 100 with dropout 20% .Added the Dense of size 2 and activation used is sigmoid . Compile model using adam optimizer Perform Model fitting on train data and evaluated the model score and accuracy.
 
 Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.
-
-
+ 
 ### Workflow:  
+
+Fist of all loaded the preprocessed file and extracted the input vectors, labels, vocabulary, and inverse vocabulary using the data_helprs.py file.
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/data_helper.png)
+
+Train and Test Data Creation 
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/CNN_TEST_TRAIN.png)
 

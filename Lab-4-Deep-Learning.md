@@ -18,7 +18,7 @@ Student Name: Sneha Mishra
 
 ### Introduction:  
 
-To apply CNN, LSTM and RNN on text and image datasets for Text and Image Classification. 
+To apply CNN, LSTM and RNN models on text and image datasets for Text and Image Classification. 
 
 ### Objective: 
  
@@ -151,4 +151,61 @@ From the above models we got below Accuracy and Loss plots.
 
 * CNN has achieved good validation accuracy with high consistency , LSTM gave average performance but not consistent as CNN.
 * LSTM model architecture is not for deployment in production .
-* CNN outperformed LSTM in training time.
+* CNN outperformed LSTM in training time.  
+
+### Objective: 
+
+To apply CNN Model on Image Dataset.
+
+### Approaches: 
+
+For CNN model training and testing. I had used the small CFIR-10 dataset. CNN Model take input image for classification and follow it definitions.
+
+We used the keras and Tensorflow as backend . Loaded the inbuilt CIFR-10 and created the CNN model with multiple Conv2D layer, Maxpooling and dropout layer.
+
+Compile the model with loss categorical_crossentropy and optimizer rmsprop. Fitted the model on tain and test data for training. Calculated score and accuracy plotted same on graph.
+
+### Workflow:  
+
+First of all we have loaded the cifr-10 .The data, split between train and test sets,converts the vectors into 
+binary class matrices.
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/CIFR_TESTTRAIN.png)
+
+Created and Compiled the model.
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/CIFR_COMPILE.png)
+
+Fitted the model on train and test. Calculated the score, accuracy and plot the graph for loss and accuracy.   
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/CIFR_FIT.png) 
+
+This Concludes the workflow.
+
+### Dataset:  
+Used inbuilt dataset from 
+
+https://www.cs.toronto.edu/~kriz/cifar.html
+
+### Parameters:   
+ 
+None
+
+### Evaluation:   
+
+With 15 Epoch and batch size 32 we will give accuracy of 71 percent. We can improve the accuracy with more epochs.
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/IMG_CNN.png)
+
+### Conclusion:  
+
+We can see from below loss and Accuracy graph CNN performs very well on image datasets.
+
+**Accuracy:**
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/cifr_accuracy_lstm.png)
+
+**Loss**
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/cifr_loss_lstm.png)
+

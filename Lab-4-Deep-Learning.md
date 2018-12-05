@@ -94,5 +94,17 @@ Fist of all loaded the preprocessed file and extracted the input vectors, labels
 
 Train and Test Data Creation 
 
-![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/CNN_TEST_TRAIN.png)
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/LSTM_TEST_TRAIN.png)
+
+Creating model, Embedding, Adding LSTM Layer Dense layer and compiling using adam optimizer.
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/LSTM_COMPILE.png)
+
+
+We fitted the model on train data and train it . Calculated the accuracy and score and plot loss and accuracy on graph.
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/LSTM_FIT.png)
+
+
+This Concludes our workflow.
 

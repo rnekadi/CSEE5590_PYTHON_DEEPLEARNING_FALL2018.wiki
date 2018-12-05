@@ -209,3 +209,8 @@ We can see from below loss and Accuracy graph CNN performs very well on image da
 
 ![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/cifr_loss_lstm.png)
 
+### References:  
+
+https://medium.com/@ksusorokina/image-classification-with-convolutional-neural-networks-496815db12a8
+https://towardsdatascience.com/recurrent-neural-networks-and-lstm-4b601dd822a5
+https://medium.com/@sabber/classifying-yelp-review-comments-using-lstm-and-word-embeddings-part-1-eb2275e4066b

@@ -1,0 +1,67 @@
+### Python Programming Lab 4
+
+ 
+### Lab ID:14
+
+Student ID: 20
+Student Name : Raju Nekadi
+
+Student ID: 19
+Student Name: Sneha Mishra
+
+### Github Link:
+
+### Video Link:  
+
+### Introduction:  
+
+To apply CNN, LSTM and RNN on text and image datasets for Text and Image Classification. 
+
+### Objective: 
+ 
+Implementing the Text Classification using the CNN Model on text dataset. 
+
+### Approaches:
+
+For Text Classification using CNN we have used the Positive and Negative Polarity datasets.First of all we have loaded preprocessed polarity data from files, split the data into words and generate labels and returns vectors, labels, vocabulary, and inverse vocabulary.
+
+Split the processed data into train and test for our model. 
+
+The setup the CNN Model using Embedding of Size 256 using the vocabulary we created. We have set 3 convolutional layers  of filter size 3 4 5 ,3 MaxPool layer, Relu activation function and then compile our model using Adam optimizer. Perform Model fitting on train data and evaluated the model score and accuracy.
+
+Also plotted the Loss and Accuracy on graph. The detailed explanation given below in workflow section.
+  
+
+### Workflow:  
+
+Fist of all loaded the preprocessed file and extracted the input vectors, labels, vocabulary, and inverse vocabulary using the data_helprs.py file.
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/data_helper.png)
+
+Train and Test Data Creation 
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/CNN_TEST_TRAIN.png)
+
+Creating Model , adding the Embedding CONV2D,MaxPool and Compile the model.
+
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/CNN_COMPILE.png) 
+
+
+Fitting the Model on train data and train it . Calculated the accuracy and score and plot loss and accuracy on graph.
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/CNN_FIT.png)
+
+This concludes our workflow.
+
+### Dataset:  
+
+http://www.cs.cornell.edu/people/pabo/movie-review-data/
+
+### Parameters:
+
+### Evaluation:
+
+### Conclusion:
+
+

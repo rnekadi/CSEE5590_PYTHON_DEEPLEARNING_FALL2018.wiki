@@ -18,6 +18,8 @@ https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/tree/master/Lab
 
 ### Video Link:  
 
+https://youtu.be/KUsG7yV8oz0 
+
 ### Introduction:  
 
 To apply CNN, LSTM and RNN models on text and image datasets for Text and Image Classification. 

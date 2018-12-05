@@ -61,10 +61,17 @@ This concludes our workflow.
 
 http://www.cs.cornell.edu/people/pabo/movie-review-data/
 
-### Parameters:
+### Parameters:  
+None
 
-### Evaluation:
+### Evaluation: 
+ 
+After  running the model for the for 20 Epochs, batch size of 80 and dropout of 50%  we got the got the score and accuracy of 72% and 75% respectively.
+
+![](https://github.com/rnekadi/CSEE5590_PYTHON_DEEPLEARNING_FALL2018/blob/master/Lab4/documentation/CNN_MODEL.png)
 
 ### Conclusion:
+
+CNN Model is very good for Text Classification.
 
 
